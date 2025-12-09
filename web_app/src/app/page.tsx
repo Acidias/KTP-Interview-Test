@@ -206,12 +206,9 @@ export default function Home() {
       <div className="container">
         {/* Header */}
         <header className="header">
-          <h1>
-            <span>Human Action </span>
-            <span className="gradient-text">Recognition</span>
-          </h1>
+          <h1>Human Action Recognition</h1>
           <p className="subtitle">
-            Skeleton-based 3D CNN models for video action classification
+            Skeleton-based 3D CNN for KTH Action Dataset Classification
           </p>
         </header>
 

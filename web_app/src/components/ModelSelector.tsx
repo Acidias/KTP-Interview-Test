@@ -1,8 +1,8 @@
 'use client';
 
-import { memo, useCallback } from 'react';
+import { memo, useCallback, useMemo } from 'react';
+import Select, { StylesConfig } from 'react-select';
 import type { ModelConfig } from '@/types';
-import { MODEL_NAMES } from '@/types';
 
 interface ModelSelectorProps {
   config: ModelConfig;
@@ -10,9 +10,124 @@ interface ModelSelectorProps {
   isLoading: boolean;
 }
 
+interface OptionType {
+  value: string;
+  label: string;
+}
+
+interface GroupedOption {
+  label: string;
+  options: OptionType[];
+}
+
+const modelOptions: GroupedOption[] = [
+  {
+    label: 'Tiny (~5-10K params)',
+    options: [
+      { value: 'tiny_base', label: 'Tiny Base' },
+      { value: 'tiny_se', label: 'Tiny SE' },
+    ],
+  },
+  {
+    label: 'Minimal (~66K params)',
+    options: [
+      { value: 'minimal_base', label: 'Minimal Base' },
+      { value: 'minimal_residual', label: 'Minimal Residual' },
+      { value: 'minimal_se', label: 'Minimal SE' },
+    ],
+  },
+  {
+    label: 'Advanced (~200K params)',
+    options: [
+      { value: 'advanced_base', label: 'Advanced Base' },
+      { value: 'advanced_residual', label: 'Advanced Residual' },
+      { value: 'advanced_se', label: 'Advanced SE' },
+    ],
+  },
+];
+
+const selectStyles: StylesConfig<OptionType, false, GroupedOption> = {
+  control: (base, state) => ({
+    ...base,
+    backgroundColor: '#fff',
+    borderColor: state.isFocused ? '#0d6efd' : '#dee2e6',
+    borderRadius: '4px',
+    minHeight: '38px',
+    boxShadow: state.isFocused ? '0 0 0 2px rgba(13, 110, 253, 0.15)' : 'none',
+    '&:hover': {
+      borderColor: '#0d6efd',
+    },
+  }),
+  menu: (base) => ({
+    ...base,
+    zIndex: 9999,
+    backgroundColor: '#fff',
+    border: '1px solid #dee2e6',
+    borderRadius: '4px',
+    boxShadow: '0 4px 12px rgba(0,0,0,0.15)',
+  }),
+  menuPortal: (base) => ({
+    ...base,
+    zIndex: 9999,
+  }),
+  option: (base, state) => ({
+    ...base,
+    backgroundColor: state.isSelected ? '#0d6efd' : state.isFocused ? '#f8f9fa' : '#fff',
+    color: state.isSelected ? '#fff' : '#212529',
+    padding: '8px 12px',
+    cursor: 'pointer',
+    '&:active': {
+      backgroundColor: '#0d6efd',
+    },
+  }),
+  group: (base) => ({
+    ...base,
+    paddingTop: 0,
+    paddingBottom: 0,
+  }),
+  groupHeading: (base) => ({
+    ...base,
+    fontSize: '0.75rem',
+    fontWeight: 600,
+    color: '#6c757d',
+    textTransform: 'uppercase',
+    padding: '8px 12px 4px',
+    marginBottom: 0,
+  }),
+  singleValue: (base) => ({
+    ...base,
+    color: '#212529',
+  }),
+  placeholder: (base) => ({
+    ...base,
+    color: '#6c757d',
+  }),
+  indicatorSeparator: () => ({
+    display: 'none',
+  }),
+  dropdownIndicator: (base) => ({
+    ...base,
+    color: '#6c757d',
+    padding: '6px',
+    '&:hover': {
+      color: '#212529',
+    },
+  }),
+};
+
 export const ModelSelector = memo(function ModelSelector({ config, onChange, isLoading }: ModelSelectorProps) {
-  const handleModelChange = useCallback((e: React.ChangeEvent<HTMLSelectElement>) => {
-    onChange({ ...config, model: e.target.value });
+  const selectedOption = useMemo(() => {
+    for (const group of modelOptions) {
+      const found = group.options.find(opt => opt.value === config.model);
+      if (found) return found;
+    }
+    return null;
+  }, [config.model]);
+
+  const handleModelChange = useCallback((option: OptionType | null) => {
+    if (option) {
+      onChange({ ...config, model: option.value });
+    }
   }, [config, onChange]);
 
   const handleFrames32 = useCallback(() => {
@@ -37,28 +152,16 @@ export const ModelSelector = memo(function ModelSelector({ config, onChange, isL
 
       <div className="select-group">
         <label className="select-label">Architecture</label>
-        <div className="custom-select">
-          <select
-            value={config.model}
-            onChange={handleModelChange}
-            disabled={isLoading}
-          >
-            <optgroup label="Tiny (~5-10K params)">
-              <option value="tiny_base">Tiny Base</option>
-              <option value="tiny_se">Tiny SE</option>
-            </optgroup>
-            <optgroup label="Minimal (~66K params)">
-              <option value="minimal_base">Minimal Base</option>
-              <option value="minimal_residual">Minimal Residual</option>
-              <option value="minimal_se">Minimal SE</option>
-            </optgroup>
-            <optgroup label="Advanced (~200K params)">
-              <option value="advanced_base">Advanced Base</option>
-              <option value="advanced_residual">Advanced Residual</option>
-              <option value="advanced_se">Advanced SE</option>
-            </optgroup>
-          </select>
-        </div>
+        <Select<OptionType, false, GroupedOption>
+          value={selectedOption}
+          onChange={handleModelChange}
+          options={modelOptions}
+          styles={selectStyles}
+          isDisabled={isLoading}
+          isSearchable={false}
+          menuPortalTarget={typeof document !== 'undefined' ? document.body : null}
+          menuPosition="fixed"
+        />
       </div>
 
       <div className="select-group">

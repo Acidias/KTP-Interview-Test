@@ -10,24 +10,25 @@
     "type-check": "tsc --noEmit"
   },
   "dependencies": {
+    "formidable": "^3.5.1",
+    "lru-cache": "^10.2.0",
     "next": "14.2.0",
     "react": "18.2.0",
     "react-dom": "18.2.0",
-    "zod": "^3.22.4",
+    "react-select": "^5.10.2",
+    "sharp": "^0.33.2",
     "uuid": "^9.0.1",
-    "lru-cache": "^10.2.0",
     "winston": "^3.11.0",
-    "formidable": "^3.5.1",
-    "sharp": "^0.33.2"
+    "zod": "^3.22.4"
   },
   "devDependencies": {
+    "@types/formidable": "^3.4.5",
     "@types/node": "20.11.0",
     "@types/react": "18.2.48",
     "@types/react-dom": "18.2.18",
     "@types/uuid": "^9.0.7",
-    "@types/formidable": "^3.4.5",
-    "typescript": "5.3.3",
     "eslint": "8.56.0",
-    "eslint-config-next": "14.2.0"
+    "eslint-config-next": "14.2.0",
+    "typescript": "5.3.3"
   }
 }
