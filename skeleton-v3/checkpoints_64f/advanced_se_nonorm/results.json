@@ -1,0 +1,37 @@
+{
+  "model": "advanced_se",
+  "normalize": false,
+  "timestamp": "2025-12-08T20:47:27.753070",
+  "seed": 42,
+  "num_params": 213014,
+  "best_val_acc": 90.0,
+  "best_epoch": 78,
+  "test_acc": 92.70833333333333,
+  "class_acc": {
+    "boxing": 100.0,
+    "handclapping": 100.0,
+    "handwaving": 100.0,
+    "jogging": 81.25,
+    "running": 75.0,
+    "walking": 100.0
+  },
+  "epochs_trained": 98,
+  "total_training_time_sec": 59.16658544540405,
+  "avg_epoch_time_sec": 0.5775320456952465,
+  "avg_train_time_sec": 0.3713302587976261,
+  "avg_val_time_sec": 0.20540253726803526,
+  "avg_samples_per_sec": 1035.581253711672,
+  "max_samples_per_sec": 1188.774580170692,
+  "gpu_info": {
+    "name": "NVIDIA RTX 2000 Ada Generation",
+    "total_memory_mb": 16075.875
+  },
+  "gpu_peak_memory_mb": 44.76025390625,
+  "avg_gpu_memory_mb": 19.533203125,
+  "config": {
+    "batch_size": 32,
+    "num_frames": 64,
+    "lr": 0.001,
+    "epochs": 100
+  }
+}

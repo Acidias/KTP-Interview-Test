@@ -1,0 +1,446 @@
+{
+  "minimal_base_norm": {
+    "model": "minimal_base",
+    "normalize": true,
+    "timestamp": "2025-12-08T02:14:17.887951",
+    "seed": 42,
+    "num_params": 66054,
+    "best_val_acc": 95.83333333333333,
+    "best_epoch": 57,
+    "test_acc": 94.79166666666667,
+    "class_acc": {
+      "boxing": 93.75,
+      "handclapping": 100.0,
+      "handwaving": 100.0,
+      "jogging": 100.0,
+      "running": 81.25,
+      "walking": 93.75
+    },
+    "epochs_trained": 77,
+    "total_training_time_sec": 67.12653112411499,
+    "avg_epoch_time_sec": 0.860901572487571,
+    "avg_train_time_sec": 0.5336674343455922,
+    "avg_val_time_sec": 0.3262542315891811,
+    "avg_samples_per_sec": 726.3217525181133,
+    "max_samples_per_sec": 898.6986429045356,
+    "gpu_info": {
+      "name": "NVIDIA RTX 4000 Ada Generation",
+      "total_memory_mb": 20146.625
+    },
+    "gpu_peak_memory_mb": 37.22265625,
+    "avg_gpu_memory_mb": 17.2822265625,
+    "config": {
+      "batch_size": 32,
+      "num_frames": 64,
+      "lr": 0.001,
+      "epochs": 100
+    }
+  },
+  "minimal_residual_norm": {
+    "model": "minimal_residual",
+    "normalize": true,
+    "timestamp": "2025-12-08T02:18:22.667115",
+    "seed": 42,
+    "num_params": 68230,
+    "best_val_acc": 94.16666666666667,
+    "best_epoch": 21,
+    "test_acc": 93.75,
+    "class_acc": {
+      "boxing": 93.75,
+      "handclapping": 100.0,
+      "handwaving": 100.0,
+      "jogging": 87.5,
+      "running": 81.25,
+      "walking": 100.0
+    },
+    "epochs_trained": 41,
+    "total_training_time_sec": 244.28453660011292,
+    "avg_epoch_time_sec": 0.8523821714447766,
+    "avg_train_time_sec": 0.5225424475786162,
+    "avg_val_time_sec": 0.32886371379945334,
+    "avg_samples_per_sec": 733.6080938755812,
+    "max_samples_per_sec": 791.8146078852276,
+    "gpu_info": {
+      "name": "NVIDIA RTX 4000 Ada Generation",
+      "total_memory_mb": 20146.625
+    },
+    "gpu_peak_memory_mb": 40.75537109375,
+    "avg_gpu_memory_mb": 17.31884765625,
+    "config": {
+      "batch_size": 32,
+      "num_frames": 64,
+      "lr": 0.001,
+      "epochs": 100
+    }
+  },
+  "minimal_se_norm": {
+    "model": "minimal_se",
+    "normalize": true,
+    "timestamp": "2025-12-08T02:20:18.965768",
+    "seed": 42,
+    "num_params": 67334,
+    "best_val_acc": 95.83333333333333,
+    "best_epoch": 43,
+    "test_acc": 96.875,
+    "class_acc": {
+      "boxing": 100.0,
+      "handclapping": 100.0,
+      "handwaving": 100.0,
+      "jogging": 100.0,
+      "running": 81.25,
+      "walking": 100.0
+    },
+    "epochs_trained": 63,
+    "total_training_time_sec": 115.75938439369202,
+    "avg_epoch_time_sec": 0.893838916506086,
+    "avg_train_time_sec": 0.5470242992280021,
+    "avg_val_time_sec": 0.3456312928880964,
+    "avg_samples_per_sec": 700.3667070762135,
+    "max_samples_per_sec": 735.2786589008022,
+    "gpu_info": {
+      "name": "NVIDIA RTX 4000 Ada Generation",
+      "total_memory_mb": 20146.625
+    },
+    "gpu_peak_memory_mb": 40.04931640625,
+    "avg_gpu_memory_mb": 17.3017578125,
+    "config": {
+      "batch_size": 32,
+      "num_frames": 64,
+      "lr": 0.001,
+      "epochs": 100
+    }
+  },
+  "advanced_base_norm": {
+    "model": "advanced_base",
+    "normalize": true,
+    "timestamp": "2025-12-08T02:20:53.477252",
+    "seed": 42,
+    "num_params": 209430,
+    "best_val_acc": 84.16666666666667,
+    "best_epoch": 17,
+    "test_acc": 79.16666666666667,
+    "class_acc": {
+      "boxing": 93.75,
+      "handclapping": 100.0,
+      "handwaving": 100.0,
+      "jogging": 0.0,
+      "running": 81.25,
+      "walking": 100.0
+    },
+    "epochs_trained": 37,
+    "total_training_time_sec": 33.99704575538635,
+    "avg_epoch_time_sec": 0.9020499474293476,
+    "avg_train_time_sec": 0.5512759298891634,
+    "avg_val_time_sec": 0.3496278105555354,
+    "avg_samples_per_sec": 694.9104479159851,
+    "max_samples_per_sec": 718.2345296766864,
+    "gpu_info": {
+      "name": "NVIDIA RTX 4000 Ada Generation",
+      "total_memory_mb": 20146.625
+    },
+    "gpu_peak_memory_mb": 41.06982421875,
+    "avg_gpu_memory_mb": 19.478515625,
+    "config": {
+      "batch_size": 32,
+      "num_frames": 64,
+      "lr": 0.001,
+      "epochs": 100
+    }
+  },
+  "advanced_residual_norm": {
+    "model": "advanced_residual",
+    "normalize": true,
+    "timestamp": "2025-12-08T02:21:56.776888",
+    "seed": 42,
+    "num_params": 217942,
+    "best_val_acc": 94.16666666666667,
+    "best_epoch": 48,
+    "test_acc": 92.70833333333333,
+    "class_acc": {
+      "boxing": 87.5,
+      "handclapping": 100.0,
+      "handwaving": 100.0,
+      "jogging": 81.25,
+      "running": 87.5,
+      "walking": 100.0
+    },
+    "epochs_trained": 68,
+    "total_training_time_sec": 62.763751745224,
+    "avg_epoch_time_sec": 0.9062521808287677,
+    "avg_train_time_sec": 0.5550501346588135,
+    "avg_val_time_sec": 0.34996288664200725,
+    "avg_samples_per_sec": 690.2885133086533,
+    "max_samples_per_sec": 729.7238364935864,
+    "gpu_info": {
+      "name": "NVIDIA RTX 4000 Ada Generation",
+      "total_memory_mb": 20146.625
+    },
+    "gpu_peak_memory_mb": 45.18994140625,
+    "avg_gpu_memory_mb": 19.6142578125,
+    "config": {
+      "batch_size": 32,
+      "num_frames": 64,
+      "lr": 0.001,
+      "epochs": 100
+    }
+  },
+  "advanced_se_norm": {
+    "model": "advanced_se",
+    "normalize": true,
+    "timestamp": "2025-12-08T02:22:35.165161",
+    "seed": 42,
+    "num_params": 213014,
+    "best_val_acc": 85.83333333333333,
+    "best_epoch": 21,
+    "test_acc": 79.16666666666667,
+    "class_acc": {
+      "boxing": 93.75,
+      "handclapping": 100.0,
+      "handwaving": 100.0,
+      "jogging": 37.5,
+      "running": 43.75,
+      "walking": 100.0
+    },
+    "epochs_trained": 41,
+    "total_training_time_sec": 37.86968922615051,
+    "avg_epoch_time_sec": 0.9086493166481576,
+    "avg_train_time_sec": 0.5567113597218584,
+    "avg_val_time_sec": 0.3505453191152433,
+    "avg_samples_per_sec": 688.3376506185385,
+    "max_samples_per_sec": 747.0042432367457,
+    "gpu_info": {
+      "name": "NVIDIA RTX 4000 Ada Generation",
+      "total_memory_mb": 20146.625
+    },
+    "gpu_peak_memory_mb": 44.51025390625,
+    "avg_gpu_memory_mb": 19.533203125,
+    "config": {
+      "batch_size": 32,
+      "num_frames": 64,
+      "lr": 0.001,
+      "epochs": 100
+    }
+  },
+  "minimal_base_nonorm": {
+    "model": "minimal_base",
+    "normalize": false,
+    "timestamp": "2025-12-08T02:25:24.367560",
+    "seed": 42,
+    "num_params": 66054,
+    "best_val_acc": 92.5,
+    "best_epoch": 54,
+    "test_acc": 93.75,
+    "class_acc": {
+      "boxing": 100.0,
+      "handclapping": 100.0,
+      "handwaving": 100.0,
+      "jogging": 93.75,
+      "running": 68.75,
+      "walking": 100.0
+    },
+    "epochs_trained": 74,
+    "total_training_time_sec": 168.71056652069092,
+    "avg_epoch_time_sec": 0.8636051931896725,
+    "avg_train_time_sec": 0.5219870805740356,
+    "avg_val_time_sec": 0.34061636795868744,
+    "avg_samples_per_sec": 734.1668345716241,
+    "max_samples_per_sec": 803.6311223392281,
+    "gpu_info": {
+      "name": "NVIDIA RTX 4000 Ada Generation",
+      "total_memory_mb": 20146.625
+    },
+    "gpu_peak_memory_mb": 37.22265625,
+    "avg_gpu_memory_mb": 17.2822265625,
+    "config": {
+      "batch_size": 32,
+      "num_frames": 64,
+      "lr": 0.001,
+      "epochs": 100
+    }
+  },
+  "minimal_residual_nonorm": {
+    "model": "minimal_residual",
+    "normalize": false,
+    "timestamp": "2025-12-08T02:26:24.548120",
+    "seed": 42,
+    "num_params": 68230,
+    "best_val_acc": 91.66666666666667,
+    "best_epoch": 47,
+    "test_acc": 81.25,
+    "class_acc": {
+      "boxing": 81.25,
+      "handclapping": 100.0,
+      "handwaving": 100.0,
+      "jogging": 68.75,
+      "running": 37.5,
+      "walking": 100.0
+    },
+    "epochs_trained": 67,
+    "total_training_time_sec": 59.65318417549133,
+    "avg_epoch_time_sec": 0.8758526061897847,
+    "avg_train_time_sec": 0.5274295522205865,
+    "avg_val_time_sec": 0.3474113336249964,
+    "avg_samples_per_sec": 726.4099701676872,
+    "max_samples_per_sec": 767.9466420885767,
+    "gpu_info": {
+      "name": "NVIDIA RTX 4000 Ada Generation",
+      "total_memory_mb": 20146.625
+    },
+    "gpu_peak_memory_mb": 40.75537109375,
+    "avg_gpu_memory_mb": 17.31884765625,
+    "config": {
+      "batch_size": 32,
+      "num_frames": 64,
+      "lr": 0.001,
+      "epochs": 100
+    }
+  },
+  "minimal_se_nonorm": {
+    "model": "minimal_se",
+    "normalize": false,
+    "timestamp": "2025-12-08T02:27:44.032384",
+    "seed": 42,
+    "num_params": 67334,
+    "best_val_acc": 94.16666666666667,
+    "best_epoch": 69,
+    "test_acc": 93.75,
+    "class_acc": {
+      "boxing": 81.25,
+      "handclapping": 100.0,
+      "handwaving": 100.0,
+      "jogging": 100.0,
+      "running": 81.25,
+      "walking": 100.0
+    },
+    "epochs_trained": 89,
+    "total_training_time_sec": 78.98474621772766,
+    "avg_epoch_time_sec": 0.873710798413566,
+    "avg_train_time_sec": 0.5309801423147823,
+    "avg_val_time_sec": 0.3415236044465826,
+    "avg_samples_per_sec": 722.3524369990309,
+    "max_samples_per_sec": 889.0919411470394,
+    "gpu_info": {
+      "name": "NVIDIA RTX 4000 Ada Generation",
+      "total_memory_mb": 20146.625
+    },
+    "gpu_peak_memory_mb": 40.04931640625,
+    "avg_gpu_memory_mb": 17.3017578125,
+    "config": {
+      "batch_size": 32,
+      "num_frames": 64,
+      "lr": 0.001,
+      "epochs": 100
+    }
+  },
+  "advanced_base_nonorm": {
+    "model": "advanced_base",
+    "normalize": false,
+    "timestamp": "2025-12-08T02:28:04.288324",
+    "seed": 42,
+    "num_params": 209430,
+    "best_val_acc": 33.333333333333336,
+    "best_epoch": 2,
+    "test_acc": 33.333333333333336,
+    "class_acc": {
+      "boxing": 0.0,
+      "handclapping": 100.0,
+      "handwaving": 0.0,
+      "jogging": 0.0,
+      "running": 100.0,
+      "walking": 0.0
+    },
+    "epochs_trained": 22,
+    "total_training_time_sec": 19.731135845184326,
+    "avg_epoch_time_sec": 0.8859817548231645,
+    "avg_train_time_sec": 0.5353426824916493,
+    "avg_val_time_sec": 0.34958039630543103,
+    "avg_samples_per_sec": 715.6040610423951,
+    "max_samples_per_sec": 740.7372852087104,
+    "gpu_info": {
+      "name": "NVIDIA RTX 4000 Ada Generation",
+      "total_memory_mb": 20146.625
+    },
+    "gpu_peak_memory_mb": 41.06982421875,
+    "avg_gpu_memory_mb": 19.478515625,
+    "config": {
+      "batch_size": 32,
+      "num_frames": 64,
+      "lr": 0.001,
+      "epochs": 100
+    }
+  },
+  "advanced_residual_nonorm": {
+    "model": "advanced_residual",
+    "normalize": false,
+    "timestamp": "2025-12-08T02:28:26.587248",
+    "seed": 42,
+    "num_params": 217942,
+    "best_val_acc": 34.166666666666664,
+    "best_epoch": 4,
+    "test_acc": 33.333333333333336,
+    "class_acc": {
+      "boxing": 0.0,
+      "handclapping": 100.0,
+      "handwaving": 0.0,
+      "jogging": 100.0,
+      "running": 0.0,
+      "walking": 0.0
+    },
+    "epochs_trained": 24,
+    "total_training_time_sec": 21.75444769859314,
+    "avg_epoch_time_sec": 0.8929601709047953,
+    "avg_train_time_sec": 0.5426257054011027,
+    "avg_val_time_sec": 0.34906988342603046,
+    "avg_samples_per_sec": 706.0072634139865,
+    "max_samples_per_sec": 724.9141394541185,
+    "gpu_info": {
+      "name": "NVIDIA RTX 4000 Ada Generation",
+      "total_memory_mb": 20146.625
+    },
+    "gpu_peak_memory_mb": 45.18994140625,
+    "avg_gpu_memory_mb": 19.6142578125,
+    "config": {
+      "batch_size": 32,
+      "num_frames": 64,
+      "lr": 0.001,
+      "epochs": 100
+    }
+  },
+  "advanced_se_nonorm": {
+    "model": "advanced_se",
+    "normalize": false,
+    "timestamp": "2025-12-08T02:33:07.329780",
+    "seed": 42,
+    "num_params": 213014,
+    "best_val_acc": 87.5,
+    "best_epoch": 82,
+    "test_acc": 85.41666666666667,
+    "class_acc": {
+      "boxing": 93.75,
+      "handclapping": 100.0,
+      "handwaving": 100.0,
+      "jogging": 43.75,
+      "running": 75.0,
+      "walking": 100.0
+    },
+    "epochs_trained": 100,
+    "total_training_time_sec": 280.18867325782776,
+    "avg_epoch_time_sec": 0.8992849946022033,
+    "avg_train_time_sec": 0.5476914238929749,
+    "avg_val_time_sec": 0.3501247262954712,
+    "avg_samples_per_sec": 699.9844527273129,
+    "max_samples_per_sec": 794.7510776560455,
+    "gpu_info": {
+      "name": "NVIDIA RTX 4000 Ada Generation",
+      "total_memory_mb": 20146.625
+    },
+    "gpu_peak_memory_mb": 47.03564453125,
+    "avg_gpu_memory_mb": 19.55845703125,
+    "config": {
+      "batch_size": 32,
+      "num_frames": 64,
+      "lr": 0.001,
+      "epochs": 100
+    }
+  }
+}
